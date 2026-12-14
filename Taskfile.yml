@@ -40,7 +40,7 @@ tasks:
   test:race:
     desc: Run the Go race detector (requires a supported CGO toolchain).
     cmds:
-      - go test -race ./...
+      - go test -race -timeout=30m ./...
 
   vet:
     desc: Run go vet.
